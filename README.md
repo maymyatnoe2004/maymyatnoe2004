@@ -1,16 +1,40 @@
-## Hi there 👋
+Hi, I'm May Myat Noe! 👋
 
-<!--
-**maymyatnoe2004/maymyatnoe2004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Software Developer | Computer Science Student
 
-Here are some ideas to get you started:
+I'm a Fourth-Year Computer Science student at Polytechnic University (Myeik), Myanmar.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about software development and enjoy learning new technologies and building practical software projects.
+
+I'm currently improving my programming skills and looking for an internship opportunity where I can gain hands-on experience by working on real-world software projects.
+
+🛠️ Technical Skills
+
+- Programming Languages: Java, Python, PHP
+- Database: MySQL
+- Web Technologies: HTML, CSS, JavaScript
+- Tools: Git, GitHub
+
+💻 Projects
+
+1. Hotel Booking and Billing System**
+  - Developed using PHP.
+  - A system for managing hotel bookings and billing.
+
+2. Pharmacy Management / POS System**
+  - A pharmacy management project.
+  - Focuses on medicine management and sales operations.
+
+🌱 Currently Learning
+  - Python Programming
+  - Java Development  
+  - Software Engineering
+  - Database Management
+
+🎯 Career Goal
+
+To become a professional software developer by gaining practical experience, improving my technical skills, and contributing to real-world software development projects.
+
+📫 Contact
+
+- GitHub: [@maymyatnoe2004](https://github.com/maymyatnoe2004)
