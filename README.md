@@ -1,8 +1,8 @@
 Hi, I'm May Myat Noe! 👋
 
-Aspiring Software Developer | Computer Science Student
+Software Developer Inten | Computer Science Student
 
-I'm a Fourth-Year Computer Science student at Polytechnic University (Myeik), Myanmar.
+I'm a Fifth-Year Computer Science student at Polytechnic University (Myeik), Myanmar.
 
 I'm passionate about software development and enjoy learning new technologies and building practical software projects.
 
